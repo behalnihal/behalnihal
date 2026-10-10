@@ -18,7 +18,7 @@ Working with APIs and event-driven data pipelines. Learning how language models 
 
 <p>
   <a href="https://github.com/behalnihal?tab=repositories"><img alt="GitHub projects" src="https://img.shields.io/badge/GitHub-Projects-181717?logo=github&logoColor=white"></a>
-  <a href="https://nihal.works"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-nihal.works-2563eb"></a>
+  <a href="https://nihalg.me"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-nihalg.me-2563eb"></a>
   <a href="https://github.com/AutomatosAI/automatos-ai/pull/846"><img alt="AutomatosAI: one merged contribution" src="https://img.shields.io/badge/AutomatosAI-1_merged-181717?logo=github&logoColor=white"></a>
 </p>
 
@@ -69,4 +69,4 @@ Added regression tests that check real repository files with Windows Git default
 
 ---
 
-[Portfolio](https://nihal.works) · [Projects](https://github.com/behalnihal?tab=repositories) · [Contributions](https://github.com/pulls?q=is%3Apr+author%3Abehalnihal+is%3Amerged)
+[Portfolio](https://nihalg.me) · [Projects](https://github.com/behalnihal?tab=repositories) · [Contributions](https://github.com/pulls?q=is%3Apr+author%3Abehalnihal+is%3Amerged)
