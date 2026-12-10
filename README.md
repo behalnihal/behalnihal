@@ -24,27 +24,6 @@ Working with APIs and event-driven data pipelines. Learning how language models 
 
 ---
 
-## things I've built
-
-**[News RAG chatbot](https://github.com/behalnihal/rag-chatbot-backend)**<br>
-*Following the path from an article to an answer.*
-
-A news Q&A backend that ingests RSS articles, creates Jina embeddings, retrieves context from Qdrant, and answers with Gemini. Redis stores the conversation history for each session.
-
-[Backend →](https://github.com/behalnihal/rag-chatbot-backend) · [Frontend →](https://github.com/behalnihal/rag-chatbot-frontend)
-
-**[Clip Farm](https://github.com/behalnihal/clip-farm)**<br>
-*Making video processing a repeatable pipeline.*
-
-A CLI and API for extracting clips, stitching in a call to action, and optionally publishing through configured social accounts. Built around Express, BullMQ, Redis, yt-dlp, and FFmpeg, with job progress exposed over server-sent events.
-
-**[HomeFix](https://github.com/behalnihal/ucc)**<br>
-*An experiment in building the whole booking flow.*
-
-A household-services booking MVP with a React Native/Expo app, a Fastify backend, and a React admin panel. The stack includes PostgreSQL/PostGIS through Supabase, Redis, and integrations for authentication, payments, and notifications.
-
----
-
 ## open source
 
 **[AutomatosAI](https://github.com/AutomatosAI/automatos-ai)** · Windows checkout regression coverage
